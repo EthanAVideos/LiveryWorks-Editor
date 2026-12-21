@@ -1,3 +1,17 @@
+May 25 - 26, 2026 2.6.9 Build 9.
+    Editor New:
+        Added a save and load system that embeds the texture and model of non-builtin addon models, which allow you share the file with out the need to include the texture or model. Or if you lost the model, it allows you to
+        just save and reopen and continue editing as logos are not final until export.
+        Introduced custom file format, .lwed LiveryWorks Editor Document.
+        Added logging system.
+        Added a SDK.
+        Introduced new addon: TexturePaint Editor.
+    Editor Fixes:
+     Fixed a long standing issue where the top icon toolbar when hovering the hover titles would display as blank white boxes.
+     Also overhualed the icon tool bar, and removed several icons to declutter the toolbar as most actions can be completed via the top dropdown menu toolbars: File, Help, View, and so on.
+     Follow icon tools removed: Load logo, Show/Hide Grid, Help, and Addon Manager.
+
+
 May 23, 2026 1.6.9 Build 8.
     Fixes:
         Moved the logo from the bottom right to the top left.

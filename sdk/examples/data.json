@@ -1,0 +1,14 @@
+{
+  "addonSystem": {
+    "checkForAddons": "true",
+    "loadAddons": "true",
+    "license": ""
+  },
+  "YourAddonName": {
+    "enabled": "true",
+    "author": "Your Name",
+    "version": "1.0.0",
+    "description": "What your addon does",
+    "addonFile": "AddonTemplate/addon.py"
+  }
+}

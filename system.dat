@@ -1,6 +1,9 @@
-Build: 8
-editor: 1.6.9
-addons
+Build: 9
+editor: 2.6.9
+sdk
+addons: 1.0.0
     qol: 0.1.3
-    svgnodeeditor: 0.3.5
+    svgnodeeditor: 0.3.6
     licensemanager: 1.0.0
+sdkAddons
+    TexturePainter: 1.2.6

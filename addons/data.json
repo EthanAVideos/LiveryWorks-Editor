@@ -2,7 +2,7 @@
   "addonSystem": {
     "checkForAddons": "true",
     "loadAddons": "true",
-    "license": ""
+    "license": "unregistered"
   },
   "LicenseManager": {
     "enabled": "true",
