@@ -14,8 +14,8 @@ Quality of Life.
 # Add-ons
 
 ## SVG Node Editor 0.2.5.
-Currently, private release, public delayed due to major bugs.
-
+Currently, allows you to load and edit simple SVG files in LWE itself and add as a logo.
+Some bugs maybe found, if so please report them.
 ## Quality of Life 0.1.3.
 Features:
 1. Live Preview: Allows you to preview logo placement and changes live instead of exporting the texture.
@@ -30,6 +30,16 @@ Deves and other modders could also copy the Built-in Models feature and add and 
       
 **Built-in Models:**
 1. Some UV issues with models, so some playing around may be needed.
+
+## TexturePainter.
+TexturePainter Editor is a add-on that allows you to load an image/texture from your computer, edit it and import as a logo to LWE. Or load a logo from LWE to the
+editor and edit it. It features a sum of tools:
+1. Painting & Brushes.
+2. Filters & Blur.
+3. Text Tool.
+4. Layers
+
+**Notice:** *Despite what the change-log under May says, this add-on has been delayed due to some much needed fine tuning and bug fixes.*
 
 # Other
 First Public Release/Repo of LWE: 1.4.7 Built 4. April 11th 2026.
